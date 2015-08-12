@@ -11,14 +11,14 @@ Aplikace umožňuje sledování pohybu zařízení Android a zasílání pozic n
 ## Nastavení
 
 * V menu Nastavení je nutné zadat minimálně dvě položky
- * URL adresa - adresa serveru, kam se mají pozice odesílat
- * Identifikátor zařízení - řetězec, který identifikuje zařízení
+ * **URL adresa** - adresa serveru, kam se mají pozice odesílat
+ * **Identifikátor zařízení** - řetězec, který identifikuje zařízení
 * Další nastavení umožňují zpřesnit způsobe lokalizace a odesílání pozic na server
- * Způsob lokalizace - na výběr je několik metod lokalizace zařízení. Čím vyšší přesnost, tím větší spotřeba energie během lokalizace.
- * Frekvence lokalizace - interval ve kterém bude zařízení zjišťovat svoji polohu (uvedený ve vteřinách)
- * Vzdálenost, vyvolávající odeslání - vzdálenost od naposledy odeslané pozice, která vyvolání nového odeslání pozice na server (v metrech). Např. hodnota 100 znamená, že pokud je zařízení alespoň 100 metrů od poslední odeslané pozice, tak se aktuálně zjištěná pozice odešle. Pokud je vzdálenost kratší, tak se pozice neodesílá (pokud ovšem není splněna podmínka odeslání na základě frekvence (viz. níže))
- * Frekvence odesílání - nejdelší časový interval, ve kterém je pozice odesílána na server. Předpokládá se, že tento interval bude delší, než frekvence zjišťování polohy. Tento interval je vhodné nastavit podle toho jak má zařízení často odesílat pozici v případě, že se nepohybuje a není tak splněna podmínka minimální vzdálenosti (viz. výše).
- * Nevypínat obrazovku při lokalizaci - pokud je tato volba nastavena, tak zařízení nevypíná obrazovku při běžící lokalizaci zařízení
+ * _Způsob lokalizace_ - na výběr je několik metod lokalizace zařízení. Čím vyšší přesnost, tím větší spotřeba energie během lokalizace.
+ * _Frekvence lokalizace_ - interval ve kterém bude zařízení zjišťovat svoji polohu (uvedený ve vteřinách)
+ * _Vzdálenost, vyvolávající odeslání_ - vzdálenost od naposledy odeslané pozice, která vyvolání nového odeslání pozice na server (v metrech). Např. hodnota 100 znamená, že pokud je zařízení alespoň 100 metrů od poslední odeslané pozice, tak se aktuálně zjištěná pozice odešle. Pokud je vzdálenost kratší, tak se pozice neodesílá (pokud ovšem není splněna podmínka odeslání na základě frekvence (viz. níže))
+ * _Frekvence odesílání_ - nejdelší časový interval, ve kterém je pozice odesílána na server. Předpokládá se, že tento interval bude delší, než frekvence zjišťování polohy. Tento interval je vhodné nastavit podle toho jak má zařízení často odesílat pozici v případě, že se nepohybuje a není tak splněna podmínka minimální vzdálenosti (viz. výše).
+ * _Nevypínat obrazovku při lokalizaci_ - pokud je tato volba nastavena, tak zařízení nevypíná obrazovku při běžící lokalizaci zařízení
 
 ## Uživatelské rozhraní
 
