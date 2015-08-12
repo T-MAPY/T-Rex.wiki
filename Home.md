@@ -10,9 +10,15 @@ Aplikace umožňuje sledování pohybu zařízení Android a zasílání pozic n
 
 ## Nastavení
 
-* V menu Nastavení je nutné zadat dvě položky
+* V menu Nastavení je nutné zadat minimálně dvě položky
  * URL adresa - adresa serveru, kam se mají pozice odesílat
  * Identifikátor zařízení - řetězec, který identifikuje zařízení
+* Další nastavení umožňují zpřesnit způsobe lokalizace a odesílání pozic na server
+ * Způsob lokalizace
+ * Frekvence lokalizace
+ * Vzdálenost, vyvolávající odeslání
+ * Frekvence odesílání
+ * Nevypínat obrazovku při lokalizaci
 
 ## Server
 
