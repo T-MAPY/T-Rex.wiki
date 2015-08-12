@@ -20,6 +20,12 @@ Aplikace umožňuje sledování pohybu zařízení Android a zasílání pozic n
  * Frekvence odesílání - nejdelší časový interval, ve kterém je pozice odesílána na server. Předpokládá se, že tento interval bude delší, než frekvence zjišťování polohy. Tento interval je vhodné nastavit podle toho jak má zařízení často odesílat pozici v případě, že se nepohybuje a není tak splněna podmínka minimální vzdálenosti (viz. výše).
  * Nevypínat obrazovku při lokalizaci - pokud je tato volba nastavena, tak zařízení nevypíná obrazovku při běžící lokalizaci zařízení
 
+## Uživatelská rozhraní
+
+* Aplikace má pouze jedno tlačítko, kterým se zapíná a vypíná lokalizace zařízení
+* Po spuštění lokalizace je možné okno aplikace zavřít, nebo přejít do jiné aplikace. Lokalizace bude probíhat nadále. 
+* V Notifikační liště se objeví zpráva, že je lokalizace T-Rex spuštěna. Kliknutím na tuto zprávu je možné znovu zobrazit hlavní okno aplikace, kde je možné lokalizaci vypnout.
+
 ## Server
 
 * Na server se odesílají data ve formátu HTML formuláře (HTTP metoda POST), kde jsou tyto položky
