@@ -3,8 +3,10 @@ Aplikace umožňuje sledování pohybu zařízení Android a zasílání pozic n
 
 ##  Instalace
 
-* Aplikaci je možné stáhnout z URL: [http://trex.svobodovi.net/t-rex.apk](http://trex.svobodovi.net/t-rex.apk)
 * V zařízení Android je nutné mít povolenou instalaci aplikaci z neznámých zdrojů (mimo Google Play). Popis např. zde: [http://www.cnet.com/how-to/how-to-install-apps-outside-of-google-play/](http://www.cnet.com/how-to/how-to-install-apps-outside-of-google-play/)
+* Aplikaci je možné stáhnout přímo v zařízení ve webovém prohlížeči z URL: [http://trex.svobodovi.net/t-rex.apk](http://trex.svobodovi.net/t-rex.apk). Stažení aplikace je nutné potvrdit.
+* Po stažení je možné spustit instalaci přímo z nástroje Stahování, nebo z jiného souborového manažera, ve kterém kliknutím na soubor t-rex.apk instalaci spustíte.
+
 
 ## Nastavení
 
