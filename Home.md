@@ -1,0 +1,24 @@
+# T-Rex
+Aplikace umožňuje sledování pohybu zařízení Android a zasílání pozic na definovaný server.
+
+##  Instalace
+
+* Aplikaci je možné stáhnout z URL: [http://trex.svobodovi.net/t-rex.apk](http://trex.svobodovi.net/t-rex.apk)
+* V zařízení Android je nutné mít povolenou instalaci z ostatních zdrojů. Popis např. zde: [http://www.cnet.com/how-to/how-to-install-apps-outside-of-google-play/](http://www.cnet.com/how-to/how-to-install-apps-outside-of-google-play/)
+
+## Nastavení
+
+* V menu Nastavení je nutné zadat dvě položky
+** URL adresa - adresa serveru, kam se mají pozice odesílat
+** Identifikátor zařízení - řetězec, který identifikuje zařízení
+
+## Server
+
+* Na server se odesílají data ve formátu HTML formuláře (HTTP metoda POST), kde jsou tyto položky
+** i = ID zařízení
+** a = latitude (WGS84)
+** o = longitude (WGS84)
+** l = nadmořská výška
+** s = rychlost pohybu
+** b = směr pohybu
+** t = čas GPS pozice ve formátu "yyyy-MM-dd'T'HH:mm:ss"
