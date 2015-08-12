@@ -29,10 +29,10 @@ Aplikace umožňuje sledování pohybu zařízení Android a zasílání pozic n
 ## Server
 
 * Na server se odesílají data ve formátu HTML formuláře (HTTP metoda POST), kde jsou tyto položky
- * i = ID zařízení
- * a = latitude (WGS84)
- * o = longitude (WGS84)
- * l = nadmořská výška
- * s = rychlost pohybu
- * b = směr pohybu
+ * i = ID zařízení (libovolný řetězec)
+ * a = latitude (WGS84) (double)
+ * o = longitude (WGS84) (double)
+ * l = nadmořská výška (double)
+ * s = rychlost pohybu (float)
+ * b = směr pohybu (float)
  * t = čas GPS pozice ve formátu "yyyy-MM-dd'T'HH:mm:ss"
