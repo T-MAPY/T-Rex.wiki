@@ -4,7 +4,7 @@ Aplikace umožňuje sledování pohybu zařízení Android a zasílání pozic n
 ##  Instalace
 
 * V zařízení Android je nutné mít povolenou instalaci aplikaci z neznámých zdrojů (mimo Google Play). Popis např. zde: [http://www.cnet.com/how-to/how-to-install-apps-outside-of-google-play/](http://www.cnet.com/how-to/how-to-install-apps-outside-of-google-play/)
-* Aplikaci je možné stáhnout přímo v zařízení ve webovém prohlížeči z URL: [http://distrib.tmapy.cz/pub/distrib/t-rex/t-rex.apk](http://distrib.tmapy.cz/pub/distrib/t-rex/t-rex.apk). Stažení aplikace je nutné potvrdit.
+* Aplikaci je možné stáhnout přímo v zařízení ve webovém prohlížeči z URL: [http://distrib.tmapy.cz/pub/distrib/t-rex/index.html](http://distrib.tmapy.cz/pub/distrib/t-rex/index.html). Stažení aplikace je nutné potvrdit.
 * Po stažení je možné spustit instalaci přímo z nástroje Stahování, nebo z jiného souborového manažera, ve kterém kliknutím na soubor t-rex.apk instalaci spustíte.
 
 
