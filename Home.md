@@ -3,7 +3,7 @@ Aplikace umožňuje sledování pohybu zařízení Android a zasílání pozic n
 
 ##  Instalace
 
-* Podporován je Android 4.1 a vyšší
+* Podporován je Android 4.1 a vyšší, včetně nainstalovaných aktualizací
 * K zařízení je třeba mít přiřazen účet Google
 * V zařízení je nutné mít povolenou instalaci aplikaci z neznámých zdrojů (mimo Google Play). Popis např. zde: [http://www.cnet.com/how-to/how-to-install-apps-outside-of-google-play/](http://www.cnet.com/how-to/how-to-install-apps-outside-of-google-play/)
 * Aplikaci je možné stáhnout přímo v zařízení ve webovém prohlížeči z URL: [http://distrib.tmapy.cz/pub/distrib/t-rex/index.html](http://distrib.tmapy.cz/pub/distrib/t-rex/index.html). Stažení aplikace je nutné potvrdit.
