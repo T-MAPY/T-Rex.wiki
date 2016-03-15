@@ -14,6 +14,7 @@ Aplikace umožňuje sledování pohybu zařízení Android a zasílání pozic n
 * V menu Nastavení je nutné zadat minimálně dvě položky
  * **URL adresa** - adresa serveru, kam se mají pozice odesílat
  * **Identifikátor zařízení** - řetězec, který identifikuje zařízení
+ * Bezpečnostní řetězec - řetězec, který se použije pro vytvoření unikátního bezpečnostního otisku, který je součástí dat odesílaných na server. Pokud server nevyžaduje ověření příchozích dat, nemusí být vyplněn. V opačném případě musí být shodný v aplikaci i nastavení serveru.
 * Další nastavení umožňují zpřesnit způsobe lokalizace a odesílání pozic na server
  * _Frekvence lokalizace_ - interval ve kterém bude zařízení zjišťovat svoji polohu (uvedený ve vteřinách)
  * _Vzdálenost, vyvolávající odeslání_ - vzdálenost od naposledy odeslané pozice, která vyvolání nového odeslání pozice na server (v metrech). Např. hodnota 100 znamená, že pokud je zařízení alespoň 100 metrů od poslední odeslané pozice, tak se aktuálně zjištěná pozice odešle. Pokud je vzdálenost kratší, tak se pozice neodesílá (pokud ovšem není splněna podmínka odeslání na základě frekvence (viz. níže))
@@ -43,3 +44,5 @@ Aplikace umožňuje sledování pohybu zařízení Android a zasílání pozic n
  * s = rychlost pohybu (float)
  * b = směr pohybu (float)
  * t = čas GPS pozice ve formátu "yyyy-MM-dd'T'HH:mm:ss"
+ * c = unikátní otisk, vytvořený z nastaveného bezpečnostního řetězce, identifikátoru zařízení a času pozice: BASE64(MD5("identifikátor zařízení" + "datum a čas pozice ve formátu yyyy-MM-dd'T'HH:mm:ss" + "uživatelem definovaný bezpečnostní řetězec"))
+
