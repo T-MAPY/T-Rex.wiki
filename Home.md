@@ -11,7 +11,7 @@ Aplikace umožňuje sledování pohybu zařízení Android a zasílání pozic n
 
 ## Nastavení
 
-* V menu Nastavení je nutné zadat minimálně dvě položky
+* V menu Nastavení je nutné zadat minimálně dvě zvýrazněné položky
  * **URL adresa** - adresa serveru, kam se mají pozice odesílat
  * **Identifikátor zařízení** - řetězec, který identifikuje zařízení
  * Bezpečnostní řetězec - řetězec, který se použije pro vytvoření unikátního bezpečnostního otisku, který je součástí dat odesílaných na server. Pokud server nevyžaduje ověření příchozích dat, nemusí být vyplněn. V opačném případě musí být shodný v aplikaci i nastavení serveru.
@@ -44,5 +44,11 @@ Aplikace umožňuje sledování pohybu zařízení Android a zasílání pozic n
  * s = rychlost pohybu (float)
  * b = směr pohybu (float)
  * t = čas GPS pozice ve formátu "yyyy-MM-dd'T'HH:mm:ss"
- * c = unikátní otisk, vytvořený z nastaveného bezpečnostního řetězce, identifikátoru zařízení a času pozice: BASE64(MD5("identifikátor zařízení" + "datum a čas pozice ve formátu yyyy-MM-dd'T'HH:mm:ss" + "uživatelem definovaný bezpečnostní řetězec"))
+ * c = unikátní otisk, vytvořený z nastaveného bezpečnostního řetězce, identifikátoru zařízení a času pozice: 
 
+### Ověření autentičnosti zprávy na serveru
+Pro ověření na serveru autentičnosti zprávy na serveru je možné využít parametr "c" v příchozích datech. V tomto parametru je uložen řetězec, který vznikne dle následujícího zjednodušeného algoritmu:
+
+> BASE64(MD5("identifikátor zařízení" + "datum a čas pozice ve formátu yyyy-MM-dd'T'HH:mm:ss" + "uživatelem definovaný bezpečnostní řetězec"))
+
+Pokud je uživatelem nastaven stejný "bezpečnostní řetězec", jaký je v konfiguraci na serveru, pak je zpráva přijata a uložena.
