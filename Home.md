@@ -45,7 +45,7 @@ Aplikace umožňuje sledování pohybu zařízení Android a zasílání pozic n
  * s = rychlost pohybu (float)
  * b = směr pohybu (float)
  * t = čas GPS pozice ve formátu "yyyy-MM-dd'T'HH:mm:ss"
- * c = unikátní bezpečnostní řetězec pro zápis zprávy na server 
+ * k = unikátní bezpečnostní řetězec (klíč) pro zápis zprávy na server 
 
 ### Autentizace klientů, zasílajících data na server
 
