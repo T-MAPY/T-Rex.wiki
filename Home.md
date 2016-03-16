@@ -12,8 +12,8 @@ Aplikace umožňuje sledování pohybu zařízení Android a zasílání pozic n
 ## Nastavení
 
 * V menu Nastavení je nutné zadat minimálně dvě zvýrazněné položky
- * **URL adresa** - adresa serveru, kam se mají pozice odesílat
  * **Identifikátor zařízení** - řetězec, který identifikuje zařízení
+ * **URL adresa** - adresa serveru, kam se mají pozice odesílat
  * _Přístupový klíč_ - řetězec, který se použije při ověření příchozí zprávy na serveru. Musí se shodovat s klíčem, který je uložený v nastavení serveru, aby byla data přijata. Pokud server nevyžaduje ověření příchozích dat, nemusí být vyplněn. 
 * Další nastavení umožňují zpřesnit způsobe lokalizace a odesílání pozic na server
  * _Frekvence lokalizace_ - interval ve kterém bude zařízení zjišťovat svoji polohu (uvedený ve vteřinách)
