@@ -14,7 +14,7 @@ Aplikace umožňuje sledování pohybu zařízení Android a zasílání pozic n
 * V menu Nastavení je nutné zadat minimálně dvě zvýrazněné položky
  * **URL adresa** - adresa serveru, kam se mají pozice odesílat
  * **Identifikátor zařízení** - řetězec, který identifikuje zařízení
- * Bezpečnostní řetězec - řetězec, který se použije pro vytvoření unikátního bezpečnostního otisku, který je součástí dat odesílaných na server. Pokud server nevyžaduje ověření příchozích dat, nemusí být vyplněn. V opačném případě musí být shodný v aplikaci i nastavení serveru.
+ * Přístupový klíč - řetězec, který se použije při ověření příchozí zprávy na serveru. Musí se shodovat s klíčem, který je uložený v nastavení serveru, aby byla data přijata. Pokud server nevyžaduje ověření příchozích dat, nemusí být vyplněn. 
 * Další nastavení umožňují zpřesnit způsobe lokalizace a odesílání pozic na server
  * _Frekvence lokalizace_ - interval ve kterém bude zařízení zjišťovat svoji polohu (uvedený ve vteřinách)
  * _Vzdálenost, vyvolávající odeslání_ - vzdálenost od naposledy odeslané pozice, která vyvolání nového odeslání pozice na server (v metrech). Např. hodnota 100 znamená, že pokud je zařízení alespoň 100 metrů od poslední odeslané pozice, tak se aktuálně zjištěná pozice odešle. Pokud je vzdálenost kratší, tak se pozice neodesílá (pokud ovšem není splněna podmínka odeslání na základě frekvence (viz. níže))
@@ -24,6 +24,7 @@ Aplikace umožňuje sledování pohybu zařízení Android a zasílání pozic n
  * _Počet uložených záznamů_ - počet záznamů o trase, které se mají ukládat v zařízení. Neukládají se celé trasy, ale pouze souhrnné informace o trase jako celku.
  * _Vyhledávání adres_ - pokud je volba zapnuta, vyhledávají se průběžně k jednotlivým polohám informace o adrese. Zvyšuje se množství přenesených dat.
  * _Nevypínat obrazovku při lokalizaci_ - pokud je tato volba nastavena, tak zařízení nevypíná obrazovku při běžící lokalizaci zařízení
+ * _Spustit lokalizaci po startu systému_ - pokud je volba nastavena, tak se lokalizace spustí automaticky po spuštění zařízení (resp. po nastartování systému Android)
  * _Kontrolovat aktualizace_ - při zaškrtnutí této volby bude aplikace při startu automaticky provádět kontrolu nových verzí.
 
 ## Uživatelské rozhraní
@@ -44,11 +45,12 @@ Aplikace umožňuje sledování pohybu zařízení Android a zasílání pozic n
  * s = rychlost pohybu (float)
  * b = směr pohybu (float)
  * t = čas GPS pozice ve formátu "yyyy-MM-dd'T'HH:mm:ss"
- * c = unikátní otisk, vytvořený z nastaveného bezpečnostního řetězce, identifikátoru zařízení a času pozice: 
+ * c = unikátní bezpečnostní řetězec pro zápis zprávy na server 
 
-### Ověření autentičnosti zprávy na serveru
-Pro ověření na serveru autentičnosti zprávy na serveru je možné využít parametr "c" v příchozích datech. V tomto parametru je uložen řetězec, který vznikne dle následujícího zjednodušeného algoritmu:
+### Autentizace klientů, zasílajících data na server
 
-> BASE64(MD5("identifikátor zařízení" + "datum a čas pozice ve formátu yyyy-MM-dd'T'HH:mm:ss" + "uživatelem definovaný bezpečnostní řetězec"))
+Pro autentičnosti zprávy zaslané na server je možné využít parametr "c" v příchozích datech. V tomto parametru je uložen řetězec, který vznikne dle následujícího zjednodušeného algoritmu:
 
-Pokud je uživatelem nastaven stejný "bezpečnostní řetězec", jaký je v konfiguraci na serveru, pak je zpráva přijata a uložena.
+> BASE64(MD5("identifikátor zařízení" + "datum a čas pozice ve formátu yyyy-MM-dd'T'HH:mm:ss" + "uživatelem definovaný přístupový klíč"))
+
+Pokud je uživatelem nastaven stejný "přístupový klíč", jaký je v konfiguraci na serveru, pak je zpráva přijata a uložena.
