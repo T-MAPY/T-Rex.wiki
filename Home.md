@@ -49,7 +49,7 @@ Aplikace umožňuje sledování pohybu zařízení Android a zasílání pozic n
 
 ### Autentizace klientů, zasílajících data na server
 
-Pro autentičnosti zprávy zaslané na server je možné využít parametr "c" v příchozích datech. V tomto parametru je uložen řetězec, který vznikne dle následujícího zjednodušeného algoritmu:
+Pro autentičnosti zprávy zaslané na server je možné využít parametr "k" v příchozích datech. V tomto parametru je uložen řetězec, který vznikne dle následujícího zjednodušeného algoritmu:
 
 > BASE64(MD5("identifikátor zařízení" + "datum a čas pozice ve formátu yyyy-MM-dd'T'HH:mm:ss" + "uživatelem definovaný přístupový klíč"))
 
