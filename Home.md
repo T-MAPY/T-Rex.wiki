@@ -37,6 +37,8 @@ Aplikace umožňuje sledování pohybu zařízení Android a zasílání pozic n
 
 ## Server
 
+### Struktura zasílaných zpráv
+
 * Na server se odesílají data ve formátu HTML formuláře (HTTP metoda POST), kde jsou tyto položky
  * i = ID zařízení (libovolný řetězec)
  * a = latitude (WGS84) (double)
